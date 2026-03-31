@@ -5,6 +5,15 @@ import ReactDom from "react-dom/client";
 // it is not html inside js
 //it is a syntactical sugar over the react to make dev life easier
 
-const jsxHeading = <h1 id="heading">Namaste React using JSX !</h1>;
+const Title = () => <h1 id="heading">Title!! Namaste React using JSX !</h1>;
+
+const HeadingComponent = () => (
+    <div id="container" >
+        <Title/>
+        <h1 className="Heading">this is react functional component</h1>
+    </div>
+);
+
 const root = ReactDom.createRoot(document.getElementById("root"));
-root.render(jsxHeading);
+
+root.render(<HeadingComponent/>);
