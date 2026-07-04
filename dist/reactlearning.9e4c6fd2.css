@@ -47,4 +47,9 @@
 .search {
   padding: 10px;
 }
+
+.filter-btn {
+  cursor: pointer;
+  margin: 10px;
+}
 /*# sourceMappingURL=reactlearning.9e4c6fd2.css.map */

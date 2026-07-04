@@ -762,88 +762,6 @@ root.render(/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)(AppLayout, {}, void 0, fals
     lineNumber: 21,
     columnNumber: 13
 }, undefined));
-const resList = [
-    {
-        id: 1,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2026/3/5/75938d65-bdbb-4daf-97cd-c2767cad634d_e84ff5ce-e974-4290-981c-e445f45226af.JPG",
-        resName: "Pista House",
-        cuisine: "Biryani, Mandi, Chinese, Shawarma",
-        rating: "4.2",
-        time: "36 minutes"
-    },
-    {
-        id: 2,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2026/5/15/e38cea3a-11ef-4845-82bb-ef5543e96e11_ea87c679-72a6-46e7-9793-dc467088cc99.png",
-        resName: "Mandi 36",
-        cuisine: "Biryani, Mandi, Soups, Shawarma",
-        rating: "4.3",
-        time: "32 minutes"
-    },
-    {
-        id: 3,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2025/11/15/03ef4b8d-df10-4723-baaa-21d27cec9c1b_645e38fc-e8d0-4fba-868e-496725cca8a5.jpeg",
-        resName: "Paradise",
-        cuisine: "Biryani, Kebabs, North Indian",
-        rating: "4.4",
-        time: "30 minutes"
-    },
-    {
-        id: 4,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/ulvpdwr38b931evdxgya",
-        resName: "Mehfil",
-        cuisine: "Biryani, Chinese, Tandoori",
-        rating: "4.1",
-        time: "28 minutes"
-    },
-    {
-        id: 5,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/1/d9445cad-8773-4209-8165-adcf80f9866f_613915.JPG",
-        resName: "KFC",
-        cuisine: "Burger, Fried Chicken, Beverages",
-        rating: "4.0",
-        time: "24 minutes"
-    },
-    {
-        id: 6,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/f1b907b0b8f86c62e4fc347c6b1434e6",
-        resName: "Domino's Pizza",
-        cuisine: "Pizza, Garlic Bread, Desserts",
-        rating: "4.3",
-        time: "25 minutes"
-    },
-    {
-        id: 7,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/18/bd9ee46c-38c0-41c1-97b8-55f098d96a02_23759.JPG",
-        resName: "McDonald's",
-        cuisine: "Burger, Fries, Wraps",
-        rating: "4.2",
-        time: "20 minutes"
-    },
-    {
-        id: 8,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/12/3c6e56a7-3400-4413-ab8d-c4def8da598e_663781.jpg",
-        resName: "Subway",
-        cuisine: "Sandwiches, Salads, Wraps",
-        rating: "4.1",
-        time: "22 minutes"
-    },
-    {
-        id: 9,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/a4ffed13eb197c6df43dfe1c756560e5",
-        resName: "Behrouz Biryani",
-        cuisine: "Biryani, Mughlai",
-        rating: "4.5",
-        time: "34 minutes"
-    },
-    {
-        id: 10,
-        image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/15/bf914dfb-b9b5-49bb-aa59-af8b06983a1d_208191.JPG",
-        resName: "Pizza Hut",
-        cuisine: "Pizza, Pasta, Garlic Bread",
-        rating: "4.0",
-        time: "29 minutes"
-    }
-];
 var _c;
 $RefreshReg$(_c, "AppLayout");
 
@@ -19926,11 +19844,21 @@ try {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 var _jsxDevRuntime = require("react/jsx-dev-runtime");
+var _react = require("react");
 var _mockdata = require("../utils/mockdata");
 var _mockdataDefault = parcelHelpers.interopDefault(_mockdata);
 var _restaurantCard = require("./RestaurantCard");
 var _restaurantCardDefault = parcelHelpers.interopDefault(_restaurantCard);
+var _s = $RefreshSig$();
 const Body = ()=>{
+    _s();
+    //let [listOfRestaurants, setListOfRestuarants] = useState(resList);
+    const arr = (0, _react.useState)((0, _mockdataDefault.default));
+    //let [listOfRestaurants, setListOfRestuarants]  = arr; 
+    let listOfRestaurants = arr[0];
+    let setListOfRestuarants = arr[1];
+    //above 4 lines are description of what is happening in line 1 of the Body.
+    //it is nothing but desctructuring of array in JS.
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
         className: "body",
         children: [
@@ -19939,19 +19867,32 @@ const Body = ()=>{
                 children: "Search"
             }, void 0, false, {
                 fileName: "src/components/Body.jsx",
-                lineNumber: 7,
+                lineNumber: 15,
                 columnNumber: 13
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                className: "filter-btn",
+                onClick: ()=>{
+                    const filteredResList = listOfRestaurants.filter((restaurant)=>restaurant.rating >= 4);
+                    console.log(listOfRestaurants);
+                    setListOfRestuarants(filteredResList);
+                },
+                children: "Top Rated Restaurants"
+            }, void 0, false, {
+                fileName: "src/components/Body.jsx",
+                lineNumber: 16,
+                columnNumber: 17
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                 className: "res-container",
                 children: [
-                    (0, _mockdataDefault.default).map((restaurant)=>{
+                    listOfRestaurants.map((restaurant)=>{
                         //inside this we will create a <RestaurantCard/> for each iteration.
                         return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _restaurantCardDefault.default), {
                             restaurant: restaurant
                         }, restaurant.id, false, {
                             fileName: "src/components/Body.jsx",
-                            lineNumber: 12,
+                            lineNumber: 29,
                             columnNumber: 21
                         }, undefined);
                     }),
@@ -19959,16 +19900,17 @@ const Body = ()=>{
                 ]
             }, void 0, true, {
                 fileName: "src/components/Body.jsx",
-                lineNumber: 8,
+                lineNumber: 25,
                 columnNumber: 13
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "src/components/Body.jsx",
-        lineNumber: 6,
+        lineNumber: 14,
         columnNumber: 9
     }, undefined);
 };
+_s(Body, "iGh6YoMd99igkgXaGddiuIio4lA=");
 _c = Body;
 exports.default = Body;
 var _c;
@@ -19979,7 +19921,7 @@ $RefreshReg$(_c, "Body");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","../utils/mockdata":"1r8tT","./RestaurantCard":"h3lE8"}],"1r8tT":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","../utils/mockdata":"1r8tT","./RestaurantCard":"h3lE8","react":"jMk1U"}],"1r8tT":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "resList", ()=>resList);
@@ -19997,7 +19939,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2026/5/15/e38cea3a-11ef-4845-82bb-ef5543e96e11_ea87c679-72a6-46e7-9793-dc467088cc99.png",
         resName: "Mandi 36",
         cuisine: "Biryani, Mandi, Soups, Shawarma",
-        rating: "4.3",
+        rating: "4.1",
         time: "32 minutes"
     },
     {
@@ -20005,7 +19947,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2025/11/15/03ef4b8d-df10-4723-baaa-21d27cec9c1b_645e38fc-e8d0-4fba-868e-496725cca8a5.jpeg",
         resName: "Paradise",
         cuisine: "Biryani, Kebabs, North Indian",
-        rating: "4.4",
+        rating: "3.2",
         time: "30 minutes"
     },
     {
@@ -20013,7 +19955,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/ulvpdwr38b931evdxgya",
         resName: "Mehfil",
         cuisine: "Biryani, Chinese, Tandoori",
-        rating: "4.1",
+        rating: "2.5",
         time: "28 minutes"
     },
     {
@@ -20021,7 +19963,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/1/d9445cad-8773-4209-8165-adcf80f9866f_613915.JPG",
         resName: "KFC",
         cuisine: "Burger, Fried Chicken, Beverages",
-        rating: "4.0",
+        rating: "3.9",
         time: "24 minutes"
     },
     {
@@ -20029,7 +19971,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/f1b907b0b8f86c62e4fc347c6b1434e6",
         resName: "Domino's Pizza",
         cuisine: "Pizza, Garlic Bread, Desserts",
-        rating: "4.3",
+        rating: "3.5",
         time: "25 minutes"
     },
     {
@@ -20037,7 +19979,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/18/bd9ee46c-38c0-41c1-97b8-55f098d96a02_23759.JPG",
         resName: "McDonald's",
         cuisine: "Burger, Fries, Wraps",
-        rating: "4.2",
+        rating: "3.8",
         time: "20 minutes"
     },
     {
@@ -20045,7 +19987,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/12/3c6e56a7-3400-4413-ab8d-c4def8da598e_663781.jpg",
         resName: "Subway",
         cuisine: "Sandwiches, Salads, Wraps",
-        rating: "4.1",
+        rating: "3.9",
         time: "22 minutes"
     },
     {
@@ -20053,7 +19995,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/a4ffed13eb197c6df43dfe1c756560e5",
         resName: "Behrouz Biryani",
         cuisine: "Biryani, Mughlai",
-        rating: "4.5",
+        rating: "4.0",
         time: "34 minutes"
     },
     {
@@ -20061,7 +20003,7 @@ const resList = [
         image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/15/bf914dfb-b9b5-49bb-aa59-af8b06983a1d_208191.JPG",
         resName: "Pizza Hut",
         cuisine: "Pizza, Pasta, Garlic Bread",
-        rating: "4.0",
+        rating: "2.8",
         time: "29 minutes"
     }
 ];

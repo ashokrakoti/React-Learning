@@ -13,7 +13,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2026/5/15/e38cea3a-11ef-4845-82bb-ef5543e96e11_ea87c679-72a6-46e7-9793-dc467088cc99.png",
     resName: "Mandi 36",
     cuisine: "Biryani, Mandi, Soups, Shawarma",
-    rating: "4.3",
+    rating: "4.1",
     time: "32 minutes",
   },
   {
@@ -21,7 +21,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/FOOD_CATALOG/IMAGES/CMS/2025/11/15/03ef4b8d-df10-4723-baaa-21d27cec9c1b_645e38fc-e8d0-4fba-868e-496725cca8a5.jpeg",
     resName: "Paradise",
     cuisine: "Biryani, Kebabs, North Indian",
-    rating: "4.4",
+    rating: "3.2",
     time: "30 minutes",
   },
   {
@@ -29,7 +29,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/ulvpdwr38b931evdxgya",
     resName: "Mehfil",
     cuisine: "Biryani, Chinese, Tandoori",
-    rating: "4.1",
+    rating: "2.5",
     time: "28 minutes",
   },
   {
@@ -37,7 +37,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/1/d9445cad-8773-4209-8165-adcf80f9866f_613915.JPG",
     resName: "KFC",
     cuisine: "Burger, Fried Chicken, Beverages",
-    rating: "4.0",
+    rating: "3.9",
     time: "24 minutes",
   },
   {
@@ -45,7 +45,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/f1b907b0b8f86c62e4fc347c6b1434e6",
     resName: "Domino's Pizza",
     cuisine: "Pizza, Garlic Bread, Desserts",
-    rating: "4.3",
+    rating: "3.5",
     time: "25 minutes",
   },
   {
@@ -53,7 +53,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/18/bd9ee46c-38c0-41c1-97b8-55f098d96a02_23759.JPG",
     resName: "McDonald's",
     cuisine: "Burger, Fries, Wraps",
-    rating: "4.2",
+    rating: "3.8",
     time: "20 minutes",
   },
   {
@@ -61,7 +61,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/12/3c6e56a7-3400-4413-ab8d-c4def8da598e_663781.jpg",
     resName: "Subway",
     cuisine: "Sandwiches, Salads, Wraps",
-    rating: "4.1",
+    rating: "3.9",
     time: "22 minutes",
   },
   {
@@ -69,7 +69,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_264,h_288,c_fill/a4ffed13eb197c6df43dfe1c756560e5",
     resName: "Behrouz Biryani",
     cuisine: "Biryani, Mughlai",
-    rating: "4.5",
+    rating: "4.0",
     time: "34 minutes",
   },
   {
@@ -77,7 +77,7 @@ export const resList = [
     image: "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/15/bf914dfb-b9b5-49bb-aa59-af8b06983a1d_208191.JPG",
     resName: "Pizza Hut",
     cuisine: "Pizza, Pasta, Garlic Bread",
-    rating: "4.0",
+    rating: "2.8",
     time: "29 minutes",
   },
 ];
