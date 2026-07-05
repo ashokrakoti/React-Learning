@@ -19852,47 +19852,67 @@ var _restaurantCardDefault = parcelHelpers.interopDefault(_restaurantCard);
 var _s = $RefreshSig$();
 const Body = ()=>{
     _s();
-    //let [listOfRestaurants, setListOfRestuarants] = useState(resList);
-    const arr = (0, _react.useState)((0, _mockdataDefault.default));
-    //let [listOfRestaurants, setListOfRestuarants]  = arr; 
-    let listOfRestaurants = arr[0];
-    let setListOfRestuarants = arr[1];
+    const [listOfRestaurants, setListOfRestuarants] = (0, _react.useState)((0, _mockdataDefault.default));
+    const [searchText, setSearchText] = (0, _react.useState)("");
+    const [showTopRated, setShowTopRated] = (0, _react.useState)(false);
+    const searchResults = listOfRestaurants.filter((res)=>{
+        const searchValue = searchText.toLowerCase();
+        const searchableText = Object.values(res).join(" ").toLowerCase();
+        const matchesSearch = !searchValue || searchableText.includes(searchValue);
+        const mathesTopRated = !showTopRated || Number(res.rating) >= 4;
+        return matchesSearch && mathesTopRated;
+    });
     //above 4 lines are description of what is happening in line 1 of the Body.
     //it is nothing but desctructuring of array in JS.
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
         className: "body",
         children: [
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "search",
-                children: "Search"
-            }, void 0, false, {
+                className: "search-container",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("input", {
+                        type: "text",
+                        placeholder: "Search for restaurants",
+                        value: searchText,
+                        onChange: (e)=>setSearchText(e.target.value)
+                    }, void 0, false, {
+                        fileName: "src/components/Body.jsx",
+                        lineNumber: 27,
+                        columnNumber: 17
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                        className: "filter-btn",
+                        onClick: ()=>{
+                            setShowTopRated((prev)=>!prev);
+                        },
+                        children: "Top Rated Restaurants"
+                    }, void 0, false, {
+                        fileName: "src/components/Body.jsx",
+                        lineNumber: 34,
+                        columnNumber: 17
+                    }, undefined)
+                ]
+            }, void 0, true, {
                 fileName: "src/components/Body.jsx",
-                lineNumber: 15,
+                lineNumber: 26,
                 columnNumber: 13
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                className: "filter-btn",
-                onClick: ()=>{
-                    const filteredResList = listOfRestaurants.filter((restaurant)=>restaurant.rating >= 4);
-                    console.log(listOfRestaurants);
-                    setListOfRestuarants(filteredResList);
-                },
-                children: "Top Rated Restaurants"
-            }, void 0, false, {
-                fileName: "src/components/Body.jsx",
-                lineNumber: 16,
-                columnNumber: 17
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                 className: "res-container",
                 children: [
-                    listOfRestaurants.map((restaurant)=>{
+                    searchResults.length === 0 ? /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
+                        children: "No restaurants found"
+                    }, void 0, false, {
+                        fileName: "src/components/Body.jsx",
+                        lineNumber: 44,
+                        columnNumber: 21
+                    }, undefined) : searchResults.map((restaurant)=>{
                         //inside this we will create a <RestaurantCard/> for each iteration.
                         return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _restaurantCardDefault.default), {
                             restaurant: restaurant
                         }, restaurant.id, false, {
                             fileName: "src/components/Body.jsx",
-                            lineNumber: 29,
+                            lineNumber: 50,
                             columnNumber: 21
                         }, undefined);
                     }),
@@ -19900,17 +19920,17 @@ const Body = ()=>{
                 ]
             }, void 0, true, {
                 fileName: "src/components/Body.jsx",
-                lineNumber: 25,
+                lineNumber: 42,
                 columnNumber: 13
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "src/components/Body.jsx",
-        lineNumber: 14,
+        lineNumber: 25,
         columnNumber: 9
     }, undefined);
 };
-_s(Body, "iGh6YoMd99igkgXaGddiuIio4lA=");
+_s(Body, "g5l6N2GR2k8sOSp/HPztD4xM7bM=");
 _c = Body;
 exports.default = Body;
 var _c;
